@@ -1,0 +1,19 @@
+[restapi]
+hostname=TO_BE_DEFINED # the hostname must match the CN or SAN (ALTNAMES) of the certificate
+port=443 # the listening port of the API [default: 443]
+timeout=3 # the delay (in seconds) before timing out [default: 3]
+key=XXXXXXXXXXXXXXXX:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX # the key used to authenticate to the API
+cacert=TO_BE_DEFINED # the CA certificate (.pem) used to authenticate the firewall
+insecure=0 # disable server certificate verification (do not use in production)
+json=0 # print the raw HTTP reponse as a JSON-formatted string
+
+[debug]
+state=0
+logfile=sns-rapi-cli.log
+logsize=20 # maximum size (in megabytes) before rotating the log file
+
+[syslog]
+state=0
+server=localhost
+port=514
+proto=2 # 1 = TCP, 2 = UDP [default: 2]
